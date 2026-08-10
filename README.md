@@ -251,7 +251,7 @@ CodeTrack-Pro
 Clone the repository
 
 ```bash
-git clone https://github.com/premjohnson/codetrack-pro.git
+git clone https://github.com/karthik1841/Student_portal.git
 ```
 
 Install Backend
@@ -402,14 +402,6 @@ Please read **SECURITY.md**.
 # 📄 License
 
 Licensed under the MIT License.
-
----
-
-# 👨‍💻 Author
-
-**Prem Johnson**
-
-GitHub: https://github.com/premjohnson
 
 ---
 
